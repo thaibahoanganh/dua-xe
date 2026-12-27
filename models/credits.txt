@@ -1,0 +1,51 @@
+Lamborghini Aventador SVJ SDC ( FREE )
+Author: SDC PERFORMANCE™️ (https://sketchfab.com/Lambo_SC04)
+Source: https://sketchfab.com/3d-models/lamborghini-aventador-svj-sdc-free-784e4656aca649cca55d6b18740a19b2
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+The GLB was supplied by the project owner. Author, source and license above
+are retained from its embedded asset.extras metadata. The original GLB is
+included unchanged as aventador-svj.glb.
+
+HOÀNG ANH RACING runtime adaptations: uniform normalization to game dimensions,
+straightened front wheels, independent rear wheel articulation, fixed-body
+batching by material, per-instance paint and existing nitro effects.
+No affiliation with or endorsement by the model author or vehicle manufacturer
+is implied.
+
+
+ADDITIONAL USER-SUPPLIED MODELS (original GLBs included unchanged)
+
+2020 Ferrari SF90 Stradale — ferrari-sf90.glb
+Author: Ddiaz Design (https://sketchfab.com/ddiaz-design)
+Source: https://sketchfab.com/3d-models/2020-ferrari-sf90-stradale-b98147fea0da42d29a2e41a4aba0fc20
+License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(CC BY-NC-SA 4.0) https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+2019 Porsche 911 (991.2) GT3 RS — porsche-gt3rs.glb
+Author: Ddiaz Design (https://sketchfab.com/ddiaz-design)
+Source: https://sketchfab.com/3d-models/2019-porsche-911-9912-gt3-rs-97ea84db846e4945961dffb8b2d7af18
+License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(CC BY-NC-SA 4.0) https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+2017 McLaren 720S — mclaren-720s.glb
+Author: _Sheep19 (https://sketchfab.com/shobhit190401)
+Source: https://sketchfab.com/3d-models/2017-mclaren-720s-f7bece69400f4640a4a3be746b44998b
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Toon — Bugatti Chiron Pur Sport — bugatti-chiron.glb
+Author: LePoint_BAT (https://sketchfab.com/LePointBAT)
+Source: https://sketchfab.com/3d-models/toon-bugatti-chiron-pur-sport-93472db8f4384038abb1af857f4956a5
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Author, source and license are retained from each supplied GLB's embedded
+asset.extras metadata. Runtime adaptations: uniform dimensional normalization,
+axis alignment, four independent rolling/steering wheel pivots, static calipers,
+material-compatible batching, per-instance body paint, emission adjustments,
+alpha glass in place of screen-space transmission, and existing nitro effects.
+Original textures, UVs and all source triangles are retained. Transport gzip is
+lossless. The McLaren retains the original low-poly style; Bugatti retains its
+original toon Pur Sport style. No author or manufacturer endorsement is implied.
